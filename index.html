@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bootstrap demo</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+  <style>
+    .div {
+      display: flex;
+      justify-content: space-evenly;
+      padding: 30px;
+      text-align: center;
+    }
+
+    .heading {
+      text-align: center;
+      padding-top: 60px;
+    }
+
+    .footer {
+      background-color: rgba(0, 0, 0, 0.637);
+      display: flex;
+      justify-content: space-evenly;
+      padding: 80px;
+
+    }
+
+    ul li {
+      list-style: none;
+    }
+    ul li a{
+      text-decoration: none;
+      color:  black;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="">
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+      <div class="container-fluid">
+        <a class="navbar-brand" href="#">Navbar</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
+          aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+
+        </div>
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#">Home</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./about.html">About</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./services.html">Service</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link" href="./contact.html">Contact</a>
+          </li>
+
+
+        </ul>
+      </div>
+    </nav>
+
+  </div>
+
+
+
+  <div>
+    <div id="carouselExample" class="carousel slide">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="https://th.bing.com/th/id/OIP.B0D7VvFRX3BEkYiVDy_M2QHaEK?w=317&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+            class="d-block w-100" style="height: 600px !important;" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="https://th.bing.com/th/id/OIP.rYfk_nixRSBKHPScLjPEDwHaEK?w=316&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+            class="d-block w-100" style="height: 600px !important;" alt="...">
+        </div>
+        <div class="carousel-item">
+          <img src="https://th.bing.com/th/id/OIP.Bb47P6ycgAHl9Widz5GMBwHaEK?w=316&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+            class="d-block w-100" style="height: 600px !important;" alt="...">
+        </div>
+      </div>
+      <button class="carousel-control-prev" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Previous</span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Next</span>
+      </button>
+    </div>
+  </div>
+
+
+
+  <div>
+    <h1 class="heading">This is Cards</h1>
+    <div class="div">
+      <div class="card" style="width: 18rem;display: flex; justify-content: center;">
+        <img src="https://th.bing.com/th/id/OIP.srBJTiq6fTnblran2AqMMAHaE7?w=249&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://th.bing.com/th/id/OIP.84f0vzyHPX2VAdayJkWEzAHaFi?w=244&h=183&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://th.bing.com/th/id/OIP.EbrI6p7RG1jO4JcY_5o2KQHaEK?w=294&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+
+
+    </div>
+
+
+
+    <div class="div">
+      <div class="card" style="width: 18rem;display: flex; justify-content: center;">
+        <img src="https://th.bing.com/th/id/OIP.srBJTiq6fTnblran2AqMMAHaE7?w=249&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://th.bing.com/th/id/OIP.84f0vzyHPX2VAdayJkWEzAHaFi?w=244&h=183&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://th.bing.com/th/id/OIP.EbrI6p7RG1jO4JcY_5o2KQHaEK?w=294&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+
+
+    </div>
+
+
+
+    <div class="div">
+      <div class="card" style="width: 18rem;display: flex; justify-content: center;">
+        <img src="https://th.bing.com/th/id/OIP.srBJTiq6fTnblran2AqMMAHaE7?w=249&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://th.bing.com/th/id/OIP.84f0vzyHPX2VAdayJkWEzAHaFi?w=244&h=183&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://th.bing.com/th/id/OIP.EbrI6p7RG1jO4JcY_5o2KQHaEK?w=294&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+
+
+    </div>
+
+
+
+    <div class="div">
+      <div class="card" style="width: 18rem;display: flex; justify-content: center;">
+        <img src="https://th.bing.com/th/id/OIP.srBJTiq6fTnblran2AqMMAHaE7?w=249&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://th.bing.com/th/id/OIP.84f0vzyHPX2VAdayJkWEzAHaFi?w=244&h=183&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+
+      <div class="card" style="width: 18rem;">
+        <img src="https://th.bing.com/th/id/OIP.EbrI6p7RG1jO4JcY_5o2KQHaEK?w=294&h=180&c=7&r=0&o=7&pid=1.7&rm=3"
+          class="card-img-top" alt="...">
+        <div class="card-body">
+          <h5 class="card-title"> Web Card </h5>
+          <p class="card-text">Some quick example text to build on the card title and make up the bulk of the card’s
+            content.</p>
+          <a href="#" class="btn btn-primary">Go somewhere</a>
+        </div>
+      </div>
+
+
+    </div>
+
+  </div>
+
+
+
+  <footer>
+    <div class="footer">
+
+      <div>
+        <h1>
+          Quick Links
+        </h1>
+        <div>
+          <ul>
+            <li>Home</li>
+            <li>About </li>
+            <li> Contant</li>
+            <li> services</li>
+          </ul>
+        </div>
+      </div>
+
+      <br>
+
+
+      <div>
+        <div>
+          <h1>
+            Contact Us
+          </h1>
+        </div>
+        <ul>
+         <li><label for="">Email :</label><a href="#">aftabalimhr786@gamil.com</a></li>
+         <li><label for="">Number : </label><a href="#"> +92 30124567</a></li>
+         <li><span>Address :</span><a href=""> Ghotki ,Saleh mahar , JAPS </a></li>
+        </ul>
+
+      </div>
+
+
+
+      <div>
+        <h1>
+          About Us
+        </h1>
+        <ul>
+          <li> This Link Provided By aftabalimhr786 </li>
+        </ul>
+      </div>
+
+
+
+
+
+
+    </div>
+
+
+
+
+
+  </footer>
+
+
+
+
+
+
+
+
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q"
+    crossorigin="anonymous"></script>
+</body>
+
+</html>
